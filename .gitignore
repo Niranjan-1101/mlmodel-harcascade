@@ -1,0 +1,13 @@
+@"
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+classroom.mp4
+output/
+output_full/
+output_scrfd/
+output_scrfd_aligned/
+results_adaptive_topk/
+"@ | Out-File -Encoding utf8 .gitignore
